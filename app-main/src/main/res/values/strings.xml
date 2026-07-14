@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">Pípni a jez</string>
+    <string name="code_not_compatible">Nekompatibilní kód.</string>
+    <string name="code_bad_checksum">Kontrolní součet kódu se neshoduje.</string>
+    <string name="code_bad_format">Nesprávný formát kódu.</string>
+    <string name="error">Chyba</string>
+    <string name="camera_error_message">Inicializace fotoaparátu selhala.</string>
+    <string name="code_camera_permission_rationale">Pro skenování čárových kódů potřebuje aplikace přístup k fotoaparátu.</string>
+    <string name="grant_permission">Autorizovat</string>
+    <string name="reading_code">Čtení kódu</string>
+    <string name="error_reading_code">Nebyl nalezen platný kód typu %1$s.</string>
+    <string name="nfc_aid">F0116B696F73656B</string>
+    <string name="card_export_service_desc">CentrumDeti.cz kiosek</string>
+    <string name="card_export_aid_desc">Vysílač ID uživatele</string>
+    <string name="btn_enable_nfc">Zapnout</string>
+    <string name="btn_change_qr">Změnit QR kód</string>
+    <string name="btn_change_qr_initial">Načíst QR kód</string>
+    <string name="nfc_enable_prompt">Pro načtení telefonu je potřeba zapnout NFC.</string>
+    <string name="nfc_not_supported">Vaše zařízení bohužel nepodporuje technologii NFC.</string>
+    <string name="nfc_sharing">Vysílání je aktivní.\nPřiložte telefon zády ke kiosku.</string>
+    <string name="init_qr_text">Začněte naskenováním svého QR kódu</string>
+    <string name="reader_ip_hint">Adresa serveru</string>
+    <string name="reader_ready">Připraven</string>
+</resources>

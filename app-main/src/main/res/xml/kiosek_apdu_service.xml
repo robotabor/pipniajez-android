@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<host-apdu-service xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:description="@string/card_export_service_desc"
+    android:requireDeviceUnlock="false"
+    android:requireDeviceScreenOn="false"
+    tools:targetApi="31">
+
+    <aid-group android:description="@string/card_export_aid_desc" android:category="other">
+        <aid-filter android:name="@string/nfc_aid"/>
+    </aid-group>
+</host-apdu-service>
